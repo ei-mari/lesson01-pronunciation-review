@@ -28,18 +28,18 @@ export async function generateMetadata(): Promise<Metadata> {
     metadataBase: new URL(origin),
     title: "LESSON 01｜英語発音 復習ラボ",
     description:
-      "短母音・子音・ミニマルペア・実用フレーズを、8本の動画と24問のクイズで復習できる学習ページです。",
+      "短母音・子音・ミニマルペア・実用フレーズを、8本の動画と31問のクイズで復習できる学習ページです。",
     openGraph: {
       type: "website",
       locale: "ja_JP",
       title: "LESSON 01｜英語発音 復習ラボ",
-      description: "8本の動画と24問のクイズで、英語発音を定着。",
+      description: "8本の動画と31問のクイズで、英語発音を定着。",
       images: [{ url: `${origin}/og.png`, width: 1200, height: 630 }],
     },
     twitter: {
       card: "summary_large_image",
       title: "LESSON 01｜英語発音 復習ラボ",
-      description: "8本の動画と24問のクイズで、英語発音を定着。",
+      description: "8本の動画と31問のクイズで、英語発音を定着。",
       images: [`${origin}/og.png`],
     },
   };

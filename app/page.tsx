@@ -128,12 +128,12 @@ const lessons: Lesson[] = [
   {
     number: "04",
     title: "TH・Y・Z・SH",
-    duration: "11:36",
+    duration: "07:22",
     category: "CONSONANTS",
     description:
       "TH・Y・Z・SH の摩擦音を、舌先の位置と空気の通り道で区別します。",
     points: ["TH の舌", "Z の摩擦", "SH の位置"],
-    videoId: "1210939237",
+    videoId: "1210969837",
     quizzes: [
       {
         question: "TH（θ/ð）は、どこをどこで覆って出す音？",
@@ -164,67 +164,67 @@ const lessons: Lesson[] = [
   },
   {
     number: "05",
-    title: "フレーズ練習とフィードバック",
-    duration: "07:21",
+    title: "単語からフレーズへ・練習とフィードバック",
+    duration: "11:26",
     category: "PHRASE WORK",
     description:
-      "単語で作った音をフレーズへ移し、リンキング・弱形・英語らしいリズムを確認します。",
-    points: ["リンキング", "弱形", "リズム"],
-    videoId: "1210939238",
+      "æ、ər（ɚ）, θ/ðという3つのターゲットで、フレーズ練習をしましょう",
+    points: ["単語からフレーズへ", "実践練習", "フィードバック"],
+    videoId: "1210969835",
     quizzes: [
       {
-        question: "子音で終わる語の次に母音で始まる語が来たら？",
+        question: "mammals /ˈmæm.əlz/を読むときのポイントを2つ教えてください。",
         answer:
-          "語と語を切らず、前の子音を次の母音へつなげます。単語を一つずつ読むより、ひとかたまりで発音します。",
+          "❶ Short A（/æ/）を正しく発音すること\n❷ Dark L（/əl/）を縮小して読むこと",
       },
       {
-        question: "for や a など、アクセントのない機能語はどうなる？",
+        question: "for quite some timeというフレーズでforを読むときのポイントを教えてください。",
         answer:
-          "母音が弱く短くなり、しばしば /ə/ に近づきます。すべての単語を同じ強さで読まないことが大切です。",
+          "/fɔr/と読むのでなく、縮小して/fɚ/と読むこと。\n\n※こちらのメカニズムはリズム・リンキングラボの本編でも詳しく解説します！",
       },
       {
-        question: "英語らしいリズムを作る基本は？",
+        question: "whalesを発音するときのポイントを２つ教えてください。",
         answer:
-          "大切な内容語を強く、間の語を弱く短くします。強弱の差をつけ、強い音から次の強い音までを滑らかにつなぎます。",
+          "❶ hは発音しないのが自然です。例えばCambridge Dictionaryを調べると/weɪlz/のように表記されています。\n❷ /eɪl/は「イ系の母音（eɪ）＋「Dark L」の並びになっているので、わたり音のY（j）が間に挟まります。つまり/weɪjlz/のように読まれるということです。\n\n※わたり音については、Lesson 4のDark Lの回に説明しています。ぜひラボのアーカイブもご確認くださいね👀",
       },
     ],
   },
   {
     number: "06",
-    title: "母音聞き分けと EPT 前半",
-    duration: "08:36",
-    category: "MINIMAL PAIRS",
+    title: "母音聞き分け",
+    duration: "05:11",
+    category: "VOWEL CONTRASTS",
     description:
-      "口を開かない母音と大きく開く母音を比較し、EPT形式のミニマルペアに挑戦します。",
-    points: ["音色の変化", "聞き分け", "EPT 前半"],
-    videoId: "1210939333",
+      "口を開かない母音と大きく開く母音を比較し、音色と口のフォームの違いを確認します。",
+    points: ["音色の変化", "口の開き", "聞き分け"],
+    videoId: "1210969836",
     quizzes: [
       {
-        question: "口を大きく開く母音は、次の子音へ移る途中であごを戻してよい？",
+        question: "/oʊ/を出す時に注意すべき2つのポイントは？",
         answer:
-          "母音が終わる前に戻さないようにします。まず母音を最後まで保ち、そのあとで L や N など次の子音へ移ります。",
+          "❶ /o/は口を開けずにリラックスした状態から少し丸くしましょう（突き出す必要はないです！）\n❷ その後に/ʊ/に変化しましょう",
       },
       {
-        question: "ミニマルペア練習の目的は、単語の意味を覚えること？",
+        question: "/ɒ/を出す時に注意すべき3つのポイントは？",
         answer:
-          "主目的は、1音だけ違う語を聞き分け・発音し分けることです。口のフォームと聞こえ方をセットで確認します。",
+          "❶ 一番下まで顎を下げましょう。\n❷ そこから唇を前に突き出しましょう。\n❸ 音色の変化はないので、最初から最後まで同じ音になります。\n\nEIGHT補足：特練では/ɒ/が登場しましたが、今までのラボでは/ɔ/として表記しておりました。新しい情報となりますが、ぜひこの機会に/ɒ/もインストールしてくださいね☺️",
       },
       {
-        question: "/iː/ と /ɪ/ の大きな違いは長さだけ？",
+        question: "/oʊ/の後にLやNが続く時に注意すべきポイントは？",
         answer:
-          "長さだけではありません。/iː/ は口角の緊張が強く、/ɪ/ はよりリラックスして中央寄りの音色になります。",
+          "oの後、一番前まで唇を突き出してOK！（音バカ米語発音イメージのuで着地してもOK）",
       },
     ],
   },
   {
     number: "07",
-    title: "EPT ミニマルペア後半",
-    duration: "10:43",
+    title: "EPT ミニマルペア",
+    duration: "14:08",
     category: "MINIMAL PAIRS",
     description:
-      "R / L、TH / S、F / V など、混同しやすい子音と母音を連続して確認します。",
-    points: ["R / L", "TH / S", "鼻音の影響"],
-    videoId: "1210939381",
+      "EPT前半から後半までをまとめ、混同しやすい母音・子音を連続して確認します。",
+    points: ["EPT 前半・後半", "R / L", "TH / S"],
+    videoId: "1210969838",
     quizzes: [
       {
         question: "R と L の違いを、舌の接触で説明すると？",
@@ -319,6 +319,13 @@ function LessonAccordion({ lesson, index }: { lesson: Lesson; index: number }) {
             視聴パスワード <code>toku26f</code>
           </div>
 
+          {(lesson.number === "05" || lesson.number === "06") && (
+            <aside className="supplement-note" aria-label="補足（by Eight）">
+              <span>補足（by Eight）</span>
+              <p>音バカ米語発音イメージは、音バカ先生がまとめた「それぞれの母音を出すときの舌の位置や口の開き」などをまとめたマップです。</p>
+            </aside>
+          )}
+
           <section className="quiz-section" aria-labelledby={`quiz-title-${lesson.number}`}>
             <div className="quiz-heading-row">
               <div>
@@ -377,6 +384,7 @@ export default function Home() {
             </p>
             <div className="hero-actions">
               <a className="primary-button" href="#part-01">Part 1から再生</a>
+              <a className="secondary-button" href="/homework">Homework</a>
               <span className="password-pill">PASSWORD · toku26f</span>
             </div>
           </div>
@@ -390,7 +398,7 @@ export default function Home() {
             <div className="stat-grid">
               <div><strong>8</strong><span>PARTS</span></div>
               <div><strong>77</strong><span>MINUTES</span></div>
-              <div><strong>24</strong><span>QUESTIONS</span></div>
+              <div><strong>31</strong><span>QUESTIONS</span></div>
             </div>
             <div className="route-line">
               <span>VOWELS</span><i />
@@ -417,16 +425,6 @@ export default function Home() {
           {lessons.map((lesson, index) => (
             <LessonAccordion lesson={lesson} index={index} key={lesson.number} />
           ))}
-        </div>
-      </section>
-
-      <section className="study-loop" aria-labelledby="study-loop-title">
-        <span className="eyebrow">THE 3-STEP LOOP</span>
-        <h2 id="study-loop-title">1パート、3ステップで。</h2>
-        <div className="loop-grid">
-          <div><span>01</span><h3>見る</h3><p>口・舌・あごのフォームに注目して動画を再生。</p></div>
-          <div><span>02</span><h3>まねる</h3><p>モデル音声の直後に、少し大げさなくらい再現。</p></div>
-          <div><span>03</span><h3>答える</h3><p>3問のクイズでポイントを言葉にして定着。</p></div>
         </div>
       </section>
 

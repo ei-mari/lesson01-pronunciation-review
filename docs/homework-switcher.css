@@ -1,0 +1,80 @@
+.homework-switcher {
+  position: relative;
+  z-index: 2;
+  max-width: 1180px;
+  margin: -34px auto 0;
+  padding: 0 24px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.homework-switcher > a,
+.homework-switcher > span {
+  min-height: 84px;
+  padding: 20px 28px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: #fff;
+  box-shadow: 0 16px 40px rgba(7, 26, 43, .1);
+  text-decoration: none;
+}
+
+.homework-switcher strong {
+  color: var(--navy);
+  font-size: 24px;
+  letter-spacing: -.02em;
+}
+
+.homework-switcher > * > span {
+  color: var(--muted);
+  font-family: monospace;
+  font-size: 11px;
+  letter-spacing: .08em;
+}
+
+.homework-switcher .is-active {
+  border-color: var(--navy);
+  background: var(--navy);
+}
+
+.homework-switcher .is-active strong,
+.homework-switcher .is-active span {
+  color: var(--mint);
+}
+
+.homework-switcher .is-pending {
+  opacity: .58;
+  cursor: not-allowed;
+}
+
+#hw1 {
+  scroll-margin-top: 24px;
+}
+
+@media (max-width: 760px) {
+  .homework-switcher {
+    margin-top: -24px;
+    padding: 0 18px;
+    gap: 8px;
+  }
+
+  .homework-switcher > a,
+  .homework-switcher > span {
+    min-height: 72px;
+    padding: 16px 18px;
+    border-radius: 14px;
+  }
+
+  .homework-switcher strong {
+    font-size: 20px;
+  }
+
+  .homework-switcher > * > span {
+    font-size: 9px;
+  }
+}

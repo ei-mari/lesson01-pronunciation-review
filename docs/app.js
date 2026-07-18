@@ -35,9 +35,9 @@ const lessons = [
     ]
   },
   {
-    number: "04", title: "TH・Y・Z・SH", duration: "11:36", category: "CONSONANTS",
+    number: "04", title: "TH・Y・Z・SH", duration: "07:22", category: "CONSONANTS",
     description: "TH・Y・Z・SH の摩擦音を、舌先の位置と空気の通り道で区別します。",
-    points: ["TH の舌", "Z の摩擦", "SH の位置"], videoId: "1210939237",
+    points: ["TH の舌", "Z の摩擦", "SH の位置"], videoId: "1210969837",
     quizzes: [
       ["TH（θ/ð）は、どこをどこで覆って出す音？", "上の歯を舌でかなり広く覆います。犬歯〜犬歯を覆いましょう。\n\n舌先でなく舌で広く犬歯を覆う形になります。\n\n鈍い柔らかな音になります。"],
       ["Theme /θim/のように、母音が続く時はTH（θ）をどんなふうに出せる？", "舌が歯についているところから、Tのつもりで発音することができます。"],
@@ -47,29 +47,29 @@ const lessons = [
     ]
   },
   {
-    number: "05", title: "フレーズ練習とフィードバック", duration: "07:21", category: "PHRASE WORK",
-    description: "単語で作った音をフレーズへ移し、リンキング・弱形・英語らしいリズムを確認します。",
-    points: ["リンキング", "弱形", "リズム"], videoId: "1210939238",
+    number: "05", title: "単語からフレーズへ・練習とフィードバック", duration: "11:26", category: "PHRASE WORK",
+    description: "æ、ər（ɚ）, θ/ðという3つのターゲットで、フレーズ練習をしましょう",
+    points: ["単語からフレーズへ", "実践練習", "フィードバック"], videoId: "1210969835",
     quizzes: [
-      ["子音で終わる語の次に母音で始まる語が来たら？", "語と語を切らず、前の子音を次の母音へつなげます。単語を一つずつ読むより、ひとかたまりで発音します。"],
-      ["for や a など、アクセントのない機能語はどうなる？", "母音が弱く短くなり、しばしば /ə/ に近づきます。すべての単語を同じ強さで読まないことが大切です。"],
-      ["英語らしいリズムを作る基本は？", "大切な内容語を強く、間の語を弱く短くします。強弱の差をつけ、強い音から次の強い音までを滑らかにつなぎます。"]
+      ["mammals /ˈmæm.əlz/を読むときのポイントを2つ教えてください。", "❶ Short A（/æ/）を正しく発音すること\n❷ Dark L（/əl/）を縮小して読むこと"],
+      ["for quite some timeというフレーズでforを読むときのポイントを教えてください。", "/fɔr/と読むのでなく、縮小して/fɚ/と読むこと。\n\n※こちらのメカニズムはリズム・リンキングラボの本編でも詳しく解説します！"],
+      ["whalesを発音するときのポイントを２つ教えてください。", "❶ hは発音しないのが自然です。例えばCambridge Dictionaryを調べると/weɪlz/のように表記されています。\n❷ /eɪl/は「イ系の母音（eɪ）＋「Dark L」の並びになっているので、わたり音のY（j）が間に挟まります。つまり/weɪjlz/のように読まれるということです。\n\n※わたり音については、Lesson 4のDark Lの回に説明しています。ぜひラボのアーカイブもご確認くださいね👀"]
     ]
   },
   {
-    number: "06", title: "母音聞き分けと EPT 前半", duration: "08:36", category: "MINIMAL PAIRS",
-    description: "口を開かない母音と大きく開く母音を比較し、EPT形式のミニマルペアに挑戦します。",
-    points: ["音色の変化", "聞き分け", "EPT 前半"], videoId: "1210939333",
+    number: "06", title: "母音聞き分け", duration: "05:11", category: "VOWEL CONTRASTS",
+    description: "口を開かない母音と大きく開く母音を比較し、音色と口のフォームの違いを確認します。",
+    points: ["音色の変化", "口の開き", "聞き分け"], videoId: "1210969836",
     quizzes: [
-      ["口を大きく開く母音は、次の子音へ移る途中であごを戻してよい？", "母音が終わる前に戻さないようにします。まず母音を最後まで保ち、そのあとで L や N など次の子音へ移ります。"],
-      ["ミニマルペア練習の目的は、単語の意味を覚えること？", "主目的は、1音だけ違う語を聞き分け・発音し分けることです。口のフォームと聞こえ方をセットで確認します。"],
-      ["/iː/ と /ɪ/ の大きな違いは長さだけ？", "長さだけではありません。/iː/ は口角の緊張が強く、/ɪ/ はよりリラックスして中央寄りの音色になります。"]
+      ["/oʊ/を出す時に注意すべき2つのポイントは？", "❶ /o/は口を開けずにリラックスした状態から少し丸くしましょう（突き出す必要はないです！）\n❷ その後に/ʊ/に変化しましょう"],
+      ["/ɒ/を出す時に注意すべき3つのポイントは？", "❶ 一番下まで顎を下げましょう。\n❷ そこから唇を前に突き出しましょう。\n❸ 音色の変化はないので、最初から最後まで同じ音になります。\n\nEIGHT補足：特練では/ɒ/が登場しましたが、今までのラボでは/ɔ/として表記しておりました。新しい情報となりますが、ぜひこの機会に/ɒ/もインストールしてくださいね☺️"],
+      ["/oʊ/の後にLやNが続く時に注意すべきポイントは？", "oの後、一番前まで唇を突き出してOK！（音バカ米語発音イメージのuで着地してもOK）"]
     ]
   },
   {
-    number: "07", title: "EPT ミニマルペア後半", duration: "10:43", category: "MINIMAL PAIRS",
-    description: "R / L、TH / S、F / V など、混同しやすい子音と母音を連続して確認します。",
-    points: ["R / L", "TH / S", "鼻音の影響"], videoId: "1210939381",
+    number: "07", title: "EPT ミニマルペア", duration: "14:08", category: "MINIMAL PAIRS",
+    description: "EPT前半から後半までをまとめ、混同しやすい母音・子音を連続して確認します。",
+    points: ["EPT 前半・後半", "R / L", "TH / S"], videoId: "1210969838",
     quizzes: [
       ["R と L の違いを、舌の接触で説明すると？", "R は舌先を上あごに触れさせず、L は舌先を歯ぐき付近につけます。接触の有無を明確に分けます。"],
       ["TH と S は、どこで摩擦を作るかが同じ？", "異なります。TH は舌と上の歯、S は舌と歯ぐき付近で摩擦を作ります。舌の位置を先に決めましょう。"],
@@ -102,6 +102,7 @@ list.innerHTML = lessons.map((lesson, index) => `
       <div class="focus-row" aria-label="このパートのポイント">${lesson.points.map((point) => `<span>${escapeHtml(point)}</span>`).join("")}</div>
       <div class="video-shell" data-video-id="${lesson.videoId}" data-title="Part ${lesson.number} ${escapeHtml(lesson.title)}"></div>
       <div class="password-note"><span class="lock-mark" aria-hidden="true">●</span>視聴パスワード <code>toku26f</code></div>
+      ${["05", "06"].includes(lesson.number) ? `<aside class="supplement-note" aria-label="補足（by Eight）"><span>補足（by Eight）</span><p>音バカ米語発音イメージは、音バカ先生がまとめた「それぞれの母音を出すときの舌の位置や口の開き」などをまとめたマップです。</p></aside>` : ""}
       <section class="quiz-section" aria-labelledby="quiz-title-${lesson.number}">
         <div class="quiz-heading-row"><div><span class="eyebrow">QUICK REVIEW</span><h3 id="quiz-title-${lesson.number}">${lesson.quizzes.length}問でチェック</h3><p class="quiz-intro">動画の範囲からクイズを用意しています。これらを見てすぐに答えが思い浮かばない箇所がある場合、動画を見て再度復習をしましょう。</p></div><span class="quiz-count">${lesson.quizzes.length} QUESTIONS</span></div>
         <div class="quiz-list">${lesson.quizzes.map((quiz, quizIndex) => `

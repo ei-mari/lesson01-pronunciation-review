@@ -5,6 +5,7 @@ import { useState } from "react";
 type Quiz = {
   question: string;
   answer: string;
+  image?: string;
 };
 
 type Lesson = {
@@ -15,6 +16,7 @@ type Lesson = {
   description: string;
   points: string[];
   videoId: string;
+  quizIntro?: string;
   quizzes: Quiz[];
 };
 
@@ -25,7 +27,7 @@ const lessons: Lesson[] = [
     duration: "08:47",
     category: "SHORT VOWELS",
     description:
-      "5つの短母音の全体像をつかみ、Short A /æ/ の口・あご・舌のフォームを確認します。",
+      "5つの短母音の全体像をつかんだあと、Short A /æ/ の練習をしましょう。",
     points: ["5つの短母音", "Short A /æ/", "気音"],
     videoId: "1210939187",
     quizzes: [
@@ -52,7 +54,7 @@ const lessons: Lesson[] = [
     duration: "10:03",
     category: "SHORT VOWELS",
     description:
-      "残り4つの短母音を、口の開き・唇の緊張・日本語との違いに注目して整理します。",
+      "Short A以外の4つの短母音を確認し、練習しましょう。",
     points: ["/ɛ/ と /ɪ/", "/ɑ/ と /ʌ/", "口のリラックス"],
     videoId: "1210939234",
     quizzes: [
@@ -90,11 +92,11 @@ const lessons: Lesson[] = [
   },
   {
     number: "03",
-    title: "T・W・F / V",
+    title: "T・W・F",
     duration: "10:37",
     category: "CONSONANTS",
     description:
-      "日本人学習者が特に注意したい T・W・F・V を、舌と唇の位置から作り直します。",
+      "子音の練習パート１です。 T・W・Fを練習しましょう。",
     points: ["T の破裂", "W の唇", "F / V の摩擦"],
     videoId: "1210939235",
     quizzes: [
@@ -131,7 +133,7 @@ const lessons: Lesson[] = [
     duration: "07:22",
     category: "CONSONANTS",
     description:
-      "TH・Y・Z・SH の摩擦音を、舌先の位置と空気の通り道で区別します。",
+      "子音の練習パート２です。 TH・Y・Z・SHを練習しましょう。",
     points: ["TH の舌", "Z の摩擦", "SH の位置"],
     videoId: "1210969837",
     quizzes: [
@@ -185,17 +187,17 @@ const lessons: Lesson[] = [
       {
         question: "whalesを発音するときのポイントを２つ教えてください。",
         answer:
-          "❶ hは発音しないのが自然です。例えばCambridge Dictionaryを調べると/weɪlz/のように表記されています。\n❷ /eɪl/は「イ系の母音（eɪ）＋「Dark L」の並びになっているので、わたり音のY（j）が間に挟まります。つまり/weɪjlz/のように読まれるということです。\n\n※わたり音については、Lesson 4のDark Lの回に説明しています。ぜひラボのアーカイブもご確認くださいね👀",
+          "❶ hは発音しないのが自然です。例えばCambridge Dictionaryを調べると/weɪlz/のように表記されています。\n❷ /eɪl/は「イ系の母音（eɪ）＋ Dark L」の並びになっているので、わたり音のY（j）が間に挟まります。つまり/weɪjlz/のように読まれるということです。\n\n※わたり音については、Lesson 4のDark Lの回に説明しています。ぜひラボのアーカイブもご確認くださいね👀",
       },
     ],
   },
   {
     number: "06",
-    title: "母音聞き分け",
+    title: "oʊ vs. ɒ：ミニマルペア",
     duration: "05:11",
     category: "VOWEL CONTRASTS",
     description:
-      "口を開かない母音と大きく開く母音を比較し、音色と口のフォームの違いを確認します。",
+      "口を開かない母音と大きく開く母音を比較し、練習しましょう。",
     points: ["音色の変化", "口の開き", "聞き分け"],
     videoId: "1210969836",
     quizzes: [
@@ -222,52 +224,51 @@ const lessons: Lesson[] = [
     duration: "14:08",
     category: "MINIMAL PAIRS",
     description:
-      "EPT前半から後半までをまとめ、混同しやすい母音・子音を連続して確認します。",
+      "EPTの練習パート１です。ミニマルペアを練習しましょう。",
     points: ["EPT 前半・後半", "R / L", "TH / S"],
     videoId: "1210969838",
+    quizIntro:
+      "それぞれ発音記号を頭で思い浮かべて発音した後、チェックをしましょう。発音の自信がなかった部分は動画で確認ください。",
     quizzes: [
-      {
-        question: "R と L の違いを、舌の接触で説明すると？",
-        answer:
-          "R は舌先を上あごに触れさせず、L は舌先を歯ぐき付近につけます。接触の有無を明確に分けます。",
-      },
-      {
-        question: "TH と S は、どこで摩擦を作るかが同じ？",
-        answer:
-          "異なります。TH は舌と上の歯、S は舌と歯ぐき付近で摩擦を作ります。舌の位置を先に決めましょう。",
-      },
-      {
-        question: "Short A の後ろに N・M が来ると、音色は変化しやすい？",
-        answer:
-          "はい。鼻へ抜ける音の影響で、Short A がやや /eə/ に近い響きへ変化することがあります。",
-      },
+      { question: "ship – sheep", answer: "ship /ʃɪp/ – sheep /ʃip/", image: "/assets/ship-sheep-answer.webp" },
+      { question: "very – berry", answer: "very /ˈvɛri/ – berry /ˈbɛri/", image: "/assets/very-berry-answer.webp" },
+      { question: "sea – see", answer: "sea /si/ – see /si/", image: "/assets/sea-see-answer.webp" },
+      { question: "bought – boat", answer: "bought /bɒt/ – boat /boʊt/", image: "/assets/bought-boat-answer.webp" },
+      { question: "pain – pen", answer: "pain /peɪn/ – pen /pɛn/", image: "/assets/pain-pen-answer.webp" },
+      { question: "rock – lock", answer: "rock /rɒk/ – lock /lɒk/", image: "/assets/rock-lock-answer.webp" },
+      { question: "heard – hard", answer: "heard /hɝd/ – hard /hɑrd/", image: "/assets/heard-hard-answer.webp" },
+      { question: "path – pass", answer: "path /pæθ/ – pass /pæs/", image: "/assets/path-pass-answer.webp" },
+      { question: "D – B", answer: "D /di/ – B /bi/", image: "/assets/d-b-answer.webp" },
+      { question: "work – walk", answer: "work /wɝk/ – walk /wɒk/", image: "/assets/work-walk-answer.webp" },
+      { question: "not – nut", answer: "not /nɒt/ – nut /nʌt/", image: "/assets/not-nut-answer.webp" },
+      { question: "off – of", answer: "off /ɒf/ – of /ʌv/", image: "/assets/off-of-answer.webp" },
+      { question: "pull – pool", answer: "pull /pʊl/ – pool /pul/", image: "/assets/pull-pool-answer.webp" },
+      { question: "fun – fan", answer: "fun /fʌn/ – fan /fæn/", image: "/assets/fun-fan-answer.webp" },
+      { question: "bowl – ball", answer: "bowl /boʊl/ – ball /bɒl/", image: "/assets/bowl-ball-answer.webp" },
     ],
   },
   {
     number: "08",
-    title: "実用フレーズとまとめ",
+    title: "EPT フレーズの確認",
     duration: "09:31",
-    category: "REAL PHRASES",
+    category: "EPT PHRASES",
     description:
-      "レッスンの音を実用フレーズへ統合し、次回までの復習ポイントを整理します。",
-    points: ["at the airport", "appointment", "open your heart"],
+      "最後にEPT basicのフレーズ対策をしましょう。",
+    points: [],
     videoId: "1210939389",
+    quizIntro:
+      "それぞれ発音記号を頭で思い浮かべて発音した後、チェックをしましょう。発音の自信がなかった部分は動画で確認ください。",
     quizzes: [
-      {
-        question: "at the airport は、単語ごとに区切って読む？",
-        answer:
-          "区切らず、子音と母音をリンクして一続きにします。弱い語を短くし、airport の強い母音を中心にリズムを作ります。",
-      },
-      {
-        question: "personal computer で、つづりの母音をすべて明瞭に読む？",
-        answer:
-          "読みません。アクセントのない母音は弱くなり、computer の強勢部分をはっきりさせます。",
-      },
-      {
-        question: "open your heart の your は、前後とどうつながる？",
-        answer:
-          "open と your、your と heart を切らずにつなげます。your は弱く滑らかにし、heart の母音と R を明確にします。",
-      },
+      { question: "at the airport", answer: "at the airport", image: "/assets/ept-phrase-1-answer.webp" },
+      { question: "make an appointment", answer: "make an appointment", image: "/assets/ept-phrase-2-answer.webp" },
+      { question: "by the way", answer: "by the way", image: "/assets/ept-phrase-3-answer.webp" },
+      { question: "personal computer", answer: "personal computer", image: "/assets/ept-phrase-4-answer.webp" },
+      { question: "boys and girls", answer: "boys and girls", image: "/assets/ept-phrase-5-answer.webp" },
+      { question: "open your heart", answer: "open your heart", image: "/assets/ept-phrase-6-answer.webp" },
+      { question: "beautiful flowers", answer: "beautiful flowers", image: "/assets/ept-phrase-7-answer.webp" },
+      { question: "New year holidays", answer: "New year holidays", image: "/assets/ept-phrase-8-answer.webp" },
+      { question: "a phone call", answer: "a phone call", image: "/assets/ept-phrase-9-answer.webp" },
+      { question: "the broken window", answer: "the broken window", image: "/assets/ept-phrase-10-answer.webp" },
     ],
   },
 ];
@@ -298,12 +299,6 @@ function LessonAccordion({ lesson, index }: { lesson: Lesson; index: number }) {
 
       {open && (
         <div className="lesson-panel" id={`lesson-panel-${lesson.number}`}>
-          <div className="focus-row" aria-label="このパートのポイント">
-            {lesson.points.map((point) => (
-              <span key={point}>{point}</span>
-            ))}
-          </div>
-
           <div className="video-shell">
             <iframe
               src={`https://player.vimeo.com/video/${lesson.videoId}?dnt=1&title=0&byline=0&portrait=0`}
@@ -316,13 +311,13 @@ function LessonAccordion({ lesson, index }: { lesson: Lesson; index: number }) {
 
           <div className="password-note">
             <span className="lock-mark" aria-hidden="true">●</span>
-            視聴パスワード <code>toku26f</code>
+            視聴パスワード : slackのメッセージをご確認ください
           </div>
 
           {(lesson.number === "05" || lesson.number === "06") && (
             <aside className="supplement-note" aria-label="補足（by Eight）">
               <span>補足（by Eight）</span>
-              <p>音バカ米語発音イメージは、音バカ先生がまとめた「それぞれの母音を出すときの舌の位置や口の開き」などをまとめたマップです。</p>
+              <p>音バカ米語発音イメージは、音バカ先生がまとめた「それぞれの母音を出すときの舌の位置や口の開き」などを示すイメージです。</p>
             </aside>
           )}
 
@@ -331,9 +326,8 @@ function LessonAccordion({ lesson, index }: { lesson: Lesson; index: number }) {
               <div>
                 <span className="eyebrow">QUICK REVIEW</span>
                 <h3 id={`quiz-title-${lesson.number}`}>{lesson.quizzes.length}問でチェック</h3>
-                <p className="quiz-intro">動画の範囲からクイズを用意しています。これらを見てすぐに答えが思い浮かばない箇所がある場合、動画を見て再度復習をしましょう。</p>
+                <p className="quiz-intro">{lesson.quizIntro ?? "動画の範囲からクイズを用意しています。これらを見てすぐに答えが思い浮かばない箇所がある場合、動画を見て再度復習をしましょう。"}</p>
               </div>
-              <span className="quiz-count">{lesson.quizzes.length} QUESTIONS</span>
             </div>
 
             <div className="quiz-list">
@@ -342,11 +336,11 @@ function LessonAccordion({ lesson, index }: { lesson: Lesson; index: number }) {
                   <summary>
                     <span className="question-number">Q{quizIndex + 1}</span>
                     <span>{quiz.question}</span>
-                    <span className="answer-label">答えを見る</span>
+                    <span className="answer-label">{["07", "08"].includes(lesson.number) ? "発音記号を見る" : "答えを見る"}</span>
                   </summary>
                   <div className="answer">
                     <span className="answer-mark">A</span>
-                    <p>{quiz.answer}</p>
+                    {quiz.image ? <img className="quiz-answer-image" src={quiz.image} alt={`${quiz.question}の答え`} /> : <p>{quiz.answer}</p>}
                   </div>
                 </details>
               ))}
@@ -385,7 +379,6 @@ export default function Home() {
             <div className="hero-actions">
               <a className="primary-button" href="#part-01">Part 1から再生</a>
               <a className="secondary-button" href="/homework">Homework</a>
-              <span className="password-pill">PASSWORD · toku26f</span>
             </div>
           </div>
 
@@ -398,7 +391,7 @@ export default function Home() {
             <div className="stat-grid">
               <div><strong>8</strong><span>PARTS</span></div>
               <div><strong>77</strong><span>MINUTES</span></div>
-              <div><strong>31</strong><span>QUESTIONS</span></div>
+              <div><strong>50</strong><span>QUESTIONS</span></div>
             </div>
             <div className="route-line">
               <span>VOWELS</span><i />
@@ -410,6 +403,14 @@ export default function Home() {
       </header>
 
       <section className="course-section" id="lessons">
+        <a className="homework-callout" href="/homework">
+          <div>
+            <span className="eyebrow">YOUR HOMEWORK</span>
+            <h2>今週の課題を確認する</h2>
+          </div>
+          <span className="homework-arrow" aria-hidden="true">→</span>
+        </a>
+
         <div className="section-intro">
           <div>
             <span className="eyebrow">YOUR REVIEW ROUTE</span>
@@ -431,6 +432,7 @@ export default function Home() {
       <footer>
         <span className="brand"><span className="brand-mark" aria-hidden="true">O</span>特練</span>
         <p>LESSON 01 · REVIEW HUB</p>
+        <a href="./homework.html">Homework</a>
         <a href="#top">ページ上部へ ↑</a>
       </footer>
     </main>

@@ -52,8 +52,98 @@
   cursor: not-allowed;
 }
 
-#hw1 {
+.homework-switcher .is-ready {
+  transition: border-color .18s ease, transform .18s ease, box-shadow .18s ease;
+}
+
+.homework-switcher .is-ready:hover {
+  border-color: var(--mint-deep);
+  box-shadow: 0 20px 46px rgba(7, 26, 43, .14);
+  transform: translateY(-2px);
+}
+
+#hw1,
+#hw2 {
   scroll-margin-top: 24px;
+}
+
+.homework-task-start {
+  margin-top: 46px;
+  border-top: 1px solid var(--line);
+}
+
+.homework-image-card-small {
+  max-width: 900px;
+  margin-right: auto;
+  margin-left: auto;
+}
+
+.homework-video-shell video {
+  width: 100%;
+  height: 100%;
+  display: block;
+  border: 0;
+  background: #000;
+  object-fit: contain;
+}
+
+.homework-next {
+  width: 86px;
+  height: 86px;
+  margin: 46px auto 24px;
+  display: grid;
+  place-content: center;
+  gap: 2px;
+  border: 1px solid var(--navy);
+  border-radius: 50%;
+  color: var(--paper-light);
+  background: var(--navy);
+  text-align: center;
+  box-shadow: 0 14px 34px rgba(7, 26, 43, .18);
+}
+
+.homework-next span {
+  color: var(--mint);
+  font-family: monospace;
+  font-size: 10px;
+  letter-spacing: .12em;
+}
+
+.homework-next strong {
+  font-size: 24px;
+  line-height: 1;
+}
+
+.homework-video-block {
+  padding-top: 12px;
+}
+
+.homework-video-heading {
+  display: grid;
+  grid-template-columns: minmax(250px, .7fr) minmax(320px, 1fr);
+  column-gap: 60px;
+  align-items: end;
+  margin-bottom: 30px;
+}
+
+.homework-video-heading .eyebrow {
+  grid-column: 1;
+}
+
+.homework-video-heading h3 {
+  grid-column: 1;
+  margin: 10px 0 0;
+  color: var(--navy);
+  font-size: clamp(32px, 4vw, 48px);
+  letter-spacing: -.04em;
+}
+
+.homework-video-heading p {
+  grid-column: 2;
+  grid-row: 1 / 3;
+  margin: 0;
+  color: var(--muted);
+  line-height: 1.85;
 }
 
 @media (max-width: 760px) {
@@ -76,5 +166,23 @@
 
   .homework-switcher > * > span {
     font-size: 9px;
+  }
+
+  .homework-next {
+    width: 74px;
+    height: 74px;
+    margin-top: 36px;
+  }
+
+  .homework-video-heading {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .homework-video-heading .eyebrow,
+  .homework-video-heading h3,
+  .homework-video-heading p {
+    grid-column: 1;
+    grid-row: auto;
   }
 }

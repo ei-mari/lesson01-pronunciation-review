@@ -462,6 +462,14 @@ a:focus-visible {
   letter-spacing: -0.03em;
 }
 
+.quiz-intro {
+  max-width: 640px;
+  margin: 10px 0 0;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.75;
+}
+
 .quiz-count {
   color: var(--coral);
   font-family: var(--font-geist-mono), monospace;
@@ -531,6 +539,7 @@ a:focus-visible {
   color: var(--muted);
   font-size: 14px;
   line-height: 1.8;
+  white-space: pre-line;
 }
 
 .study-loop {

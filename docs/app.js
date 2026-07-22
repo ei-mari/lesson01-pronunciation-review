@@ -72,21 +72,21 @@ const lessons = [
     points: ["EPT 前半・後半", "R / L", "TH / S"], videoId: "1210969838",
     quizIntro: "それぞれ発音記号を頭で思い浮かべて発音した後、チェックをしましょう。発音の自信がなかった部分は動画で確認ください。",
     quizzes: [
-      ["ship – sheep", "ship /ʃɪp/ – sheep /ʃip/", "./assets/ship-sheep-answer.webp"],
-      ["very – berry", "very /ˈvɛri/ – berry /ˈbɛri/", "./assets/very-berry-answer.webp"],
-      ["sea – see", "sea /si/ – see /si/", "./assets/sea-see-answer.webp"],
-      ["bought – boat", "bought /bɒt/ – boat /boʊt/", "./assets/bought-boat-answer.webp"],
-      ["pain – pen", "pain /peɪn/ – pen /pɛn/", "./assets/pain-pen-answer.webp"],
-      ["rock – lock", "rock /rɒk/ – lock /lɒk/", "./assets/rock-lock-answer.webp"],
-      ["heard – hard", "heard /hɝd/ – hard /hɑrd/", "./assets/heard-hard-answer.webp"],
-      ["path – pass", "path /pæθ/ – pass /pæs/", "./assets/path-pass-answer.webp"],
-      ["D – B", "D /di/ – B /bi/", "./assets/d-b-answer.webp"],
-      ["work – walk", "work /wɝk/ – walk /wɒk/", "./assets/work-walk-answer.webp"],
-      ["not – nut", "not /nɒt/ – nut /nʌt/", "./assets/not-nut-answer.webp"],
-      ["off – of", "off /ɒf/ – of /ʌv/", "./assets/off-of-answer.webp"],
-      ["pull – pool", "pull /pʊl/ – pool /pul/", "./assets/pull-pool-answer.webp"],
-      ["fun – fan", "fun /fʌn/ – fan /fæn/", "./assets/fun-fan-answer.webp"],
-      ["bowl – ball", "bowl /boʊl/ – ball /bɒl/", "./assets/bowl-ball-answer.webp"]
+      ["ship – sheep", "ship /ʃɪp/ – sheep /ʃip/", "../assets/ship-sheep-answer.webp"],
+      ["very – berry", "very /ˈvɛri/ – berry /ˈbɛri/", "../assets/very-berry-answer.webp"],
+      ["sea – see", "sea /si/ – see /si/", "../assets/sea-see-answer.webp"],
+      ["bought – boat", "bought /bɒt/ – boat /boʊt/", "../assets/bought-boat-answer.webp"],
+      ["pain – pen", "pain /peɪn/ – pen /pɛn/", "../assets/pain-pen-answer.webp"],
+      ["rock – lock", "rock /rɒk/ – lock /lɒk/", "../assets/rock-lock-answer.webp"],
+      ["heard – hard", "heard /hɝd/ – hard /hɑrd/", "../assets/heard-hard-answer.webp"],
+      ["path – pass", "path /pæθ/ – pass /pæs/", "../assets/path-pass-answer.webp"],
+      ["D – B", "D /di/ – B /bi/", "../assets/d-b-answer.webp"],
+      ["work – walk", "work /wɝk/ – walk /wɒk/", "../assets/work-walk-answer.webp"],
+      ["not – nut", "not /nɒt/ – nut /nʌt/", "../assets/not-nut-answer.webp"],
+      ["off – of", "off /ɒf/ – of /ʌv/", "../assets/off-of-answer.webp"],
+      ["pull – pool", "pull /pʊl/ – pool /pul/", "../assets/pull-pool-answer.webp"],
+      ["fun – fan", "fun /fʌn/ – fan /fæn/", "../assets/fun-fan-answer.webp"],
+      ["bowl – ball", "bowl /boʊl/ – ball /bɒl/", "../assets/bowl-ball-answer.webp"]
     ]
   },
   {
@@ -95,16 +95,16 @@ const lessons = [
     points: [], videoId: "1210939389",
     quizIntro: "それぞれ発音記号を頭で思い浮かべて発音した後、チェックをしましょう。発音の自信がなかった部分は動画で確認ください。",
     quizzes: [
-      ["at the airport", "at the airport", "./assets/ept-phrase-1-answer.webp"],
-      ["make an appointment", "make an appointment", "./assets/ept-phrase-2-answer.webp"],
-      ["by the way", "by the way", "./assets/ept-phrase-3-answer.webp"],
-      ["personal computer", "personal computer", "./assets/ept-phrase-4-answer.webp"],
-      ["boys and girls", "boys and girls", "./assets/ept-phrase-5-answer.webp"],
-      ["open your heart", "open your heart", "./assets/ept-phrase-6-answer.webp"],
-      ["beautiful flowers", "beautiful flowers", "./assets/ept-phrase-7-answer.webp"],
-      ["New year holidays", "New year holidays", "./assets/ept-phrase-8-answer.webp"],
-      ["a phone call", "a phone call", "./assets/ept-phrase-9-answer.webp"],
-      ["the broken window", "the broken window", "./assets/ept-phrase-10-answer.webp"]
+      ["at the airport", "at the airport", "../assets/ept-phrase-1-answer.webp"],
+      ["make an appointment", "make an appointment", "../assets/ept-phrase-2-answer.webp"],
+      ["by the way", "by the way", "../assets/ept-phrase-3-answer.webp"],
+      ["personal computer", "personal computer", "../assets/ept-phrase-4-answer.webp"],
+      ["boys and girls", "boys and girls", "../assets/ept-phrase-5-answer.webp"],
+      ["open your heart", "open your heart", "../assets/ept-phrase-6-answer.webp"],
+      ["beautiful flowers", "beautiful flowers", "../assets/ept-phrase-7-answer.webp"],
+      ["New year holidays", "New year holidays", "../assets/ept-phrase-8-answer.webp"],
+      ["a phone call", "a phone call", "../assets/ept-phrase-9-answer.webp"],
+      ["the broken window", "the broken window", "../assets/ept-phrase-10-answer.webp"]
     ]
   }
 ];
